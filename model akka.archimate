@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="(new model)" id="id-c09ebb17e28149a1ab39c22358ac1322" version="5.0.0">
+  <folder name="Strategy" id="id-478e23fbcb5b45dca24e2dbd4c59f68b" type="strategy"/>
+  <folder name="Business" id="id-9da0ade45a764627b95edcb2beac7a41" type="business">
+    <element xsi:type="archimate:BusinessProcess" name="Prise de Décision" id="id-dcc838f2670f495d87b72ef43f6164c6"><documentation>DERNIÈRE DÉCISION ODOO:
+- Tâche: Migration Cloud AKKA
+- Résultat: OUI
+- Score: 100.0%</documentation></element>
+    <element xsi:type="archimate:BusinessActor" name="Manager AKKA" id="id-7bf63cc5cebf45a38d1c139f6bb54bc6"/>
+  </folder>
+  <folder name="Application" id="id-7ae3991886a84239a2e15621de01c49a" type="application">
+    <element xsi:type="archimate:ApplicationComponent" name="Odoo ERP" id="id-13d3a83709424f21a665e311ad0ff7e5"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Google sheets" id="id-a04f432c8d8749479f44a1b6d3e319de"/>
+  </folder>
+  <folder name="Technology &amp; Physical" id="id-56275c0086e6401bae7d13bd2e9f6a93" type="technology"/>
+  <folder name="Motivation" id="id-db2df35f523b49b09f8a177c8446f6ce" type="motivation"/>
+  <folder name="Implementation &amp; Migration" id="id-7fdac3f1e002479f9d2c26135db57219" type="implementation_migration"/>
+  <folder name="Other" id="id-26b9099890ee4340a640d73701ad618d" type="other"/>
+  <folder name="Relations" id="id-bc2780c0298d43638ccab4ff656ff975" type="relations">
+    <element xsi:type="archimate:AssignmentRelationship" id="id-5f179db26c5b4450b643df37f2d07675" source="id-7bf63cc5cebf45a38d1c139f6bb54bc6" target="id-dcc838f2670f495d87b72ef43f6164c6"/>
+  </folder>
+  <folder name="Views" id="id-06b0b81445f544dd9860a324f8d82e96" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="AKKA Urbanisation" id="id-5f6b9281f9f04ab396de17c80937b2c6">
+      <child xsi:type="archimate:DiagramObject" id="id-314f0b0e84dd4b328453f9fe9ea0c93e" archimateElement="id-dcc838f2670f495d87b72ef43f6164c6">
+        <bounds x="32" y="160" width="120" height="55"/>
+      <documentation>DERNIÈRE DÉCISION ODOO:
+- Tâche: Migration Cloud AKKA
+- Résultat: OUI
+- Score: 100.0%</documentation></child>
+      <child xsi:type="archimate:DiagramObject" id="id-ed2c5514f76040deae76a4af610f8d62" archimateElement="id-13d3a83709424f21a665e311ad0ff7e5">
+        <bounds x="126" y="316" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-42b332a2c64142d198fbda856c637d32" archimateElement="id-a04f432c8d8749479f44a1b6d3e319de">
+        <bounds x="392" y="328" width="120" height="55"/>
+      </child>
+    </element>
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Dashboard AKKA" id="id-b80b29e54a614e67a5fa89045d9c2d97">
+      <child xsi:type="archimate:DiagramObject" id="id-0569be7a68954eb5b8ee2fb43ef73dbe" targetConnections="id-14391d58cce24c45a37a4621c9343f44" archimateElement="id-dcc838f2670f495d87b72ef43f6164c6">
+        <bounds x="142" y="330" width="120" height="55"/>
+      <documentation>DERNIÈRE DÉCISION ODOO:
+- Tâche: Migration Cloud AKKA
+- Résultat: OUI
+- Score: 100.0%</documentation></child>
+      <child xsi:type="archimate:DiagramObject" id="id-a032d322385349d9828bb12eb5d65124" archimateElement="id-a04f432c8d8749479f44a1b6d3e319de">
+        <bounds x="79" y="566" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-ad410d11e5cd426dba478be744a85909" archimateElement="id-13d3a83709424f21a665e311ad0ff7e5">
+        <bounds x="276" y="566" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-b545f01a9d0943f0977c5fcaddda2c20" archimateElement="id-7bf63cc5cebf45a38d1c139f6bb54bc6">
+        <bounds x="48" y="60" width="120" height="55"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-14391d58cce24c45a37a4621c9343f44" source="id-b545f01a9d0943f0977c5fcaddda2c20" target="id-0569be7a68954eb5b8ee2fb43ef73dbe" archimateRelationship="id-5f179db26c5b4450b643df37f2d07675"/>
+      </child>
+    </element>
+  </folder>
+</archimate:model>
